@@ -1,0 +1,15 @@
+{
+  "folder": "baseline/u1.1.3",
+  "label": "U1.1.3 Review Baseline — rebuilt with preview storage isolation",
+  "storageNamespace": "baseline-u1.1.3",
+  "sourceCommit": "b00526927cb1c016767aa8d600717e5c98157c64",
+  "storageIsolation": "application-level (namespaced localStorage keys); not a separate browser origin",
+  "note": "U1.1.3 Review Baseline — rebuilt with preview storage isolation. Not byte-identical to production, and not only storage changes: built from release source bf5a4d4 (public deployment c3ee607) plus Patch 1 (preview storage isolation) and Patch 2 (shared sources extraction and import-boundary correction).",
+  "originalReleaseSourceCommit": "bf5a4d4051bdff1cd718b9ec75e0d10c6d595552",
+  "originalPublicDeploymentCommit": "c3ee607f9e485f287abfdb542f284f8cac84239e",
+  "patches": [
+    "Patch 1: preview storage isolation (src/storageNamespace.ts and tests; appStorage() in the storage modules; namespaced cross-tab check; preview-only export file suffixes; build-time namespace check in vite.config.ts)",
+    "Patch 2: shared sources extraction and import-boundary correction (src/content/sources.ts; learningPages.ts and modules.ts import it), fixing a test failure present since U1 that Vitest's module cache had hidden"
+  ],
+  "byteIdenticalToProduction": false
+}
