@@ -2,6 +2,6 @@
   "folder": "e1",
   "label": "E1 candidate",
   "storageNamespace": "e1",
-  "sourceCommit": "5979bab8956fa60d5ad29a6c86931ed2cd5a89dd",
+  "sourceCommit": "10e1d30088351753441ad0e45bd6de736d291eef",
   "storageIsolation": "application-level (namespaced localStorage keys); not a separate browser origin"
 }
