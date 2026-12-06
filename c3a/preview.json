@@ -1,0 +1,10 @@
+{
+  "folder": "c3a",
+  "label": "C3a candidate",
+  "storageNamespace": "c3a",
+  "sourceCommit": "a9318388b842867ced3ac969dcbe7ce5cb11f5bc",
+  "storageIsolation": "application-level (namespaced localStorage keys); not a separate browser origin",
+  "implementationTopics": [
+    "volume-rendering"
+  ]
+}
