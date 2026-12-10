@@ -1,0 +1,10 @@
+{
+  "folder": "e2-candidate-1",
+  "label": "E2 candidate 1 - E2-1a E2-1b E2-2",
+  "storageNamespace": "e2-candidate-1",
+  "sourceCommit": "a198f6464d203b1671e7d026004d6f2aae0e3a8a",
+  "storageIsolation": "application-level (namespaced localStorage keys); not a separate browser origin",
+  "implementationTopics": [
+    "volume-rendering"
+  ]
+}
